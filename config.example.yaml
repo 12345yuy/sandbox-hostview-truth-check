@@ -1,0 +1,20 @@
+# Example configuration for sandbox-hostview-truth-check.
+# Copy to config.yaml and edit locally. config.yaml is gitignored.
+#
+# WARNING: never commit real identifiers, credentials, account IDs, region
+# names, host details, or production measurements to this file. Keep only
+# invented, example-only values in examples.
+#
+# Ratio at or above which a reported value is considered a host-view multiple
+# of the measured value. Default is 2.
+#
+# hostview_ratio: 2
+#
+# Example (invented, for illustration only): flag reports that are 4x or more
+# the measured quota.
+#
+# hostview_ratio: 4
+#
+# Example (invented, for illustration only): a stricter threshold.
+#
+# hostview_ratio: 8
